@@ -1,5 +1,5 @@
 """
-Mall Customer Segmentation — Interactive ML Dashboard (modular)
+Unsupervised-learning-Clustering — Interactive ML Dashboard (modular)
 ==================================================================
 Entry point: layout, navigation, sidebar. All data/ML logic lives in
 src/, all reusable UI pieces live in components/.
