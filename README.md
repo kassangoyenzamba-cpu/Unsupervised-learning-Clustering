@@ -1,4 +1,13 @@
-# Mall Customer Segmentation ML Dashboard — Modular Edition
+# Unsupervised-learning-Clustering: Live Application
+
+Click the badge or the link below to open the interactive dashboard in a new tab:
+
+<a href="https://2spnmqlc9wyymbb3cpn3ux.streamlit.app/" target="_blank">
+  <img src="https://streamlit.io" alt="Streamlit App">
+</a>
+
+<a href="https://2spnmqlc9wyymbb3cpn3ux.streamlit.app/" target="_blank"> Open Interactive ML Dashboard</a>
+
 
 Same functionality as the single-file version, restructured into the
 `src/` / `components/` / `tests/` architecture: clustering logic separated
